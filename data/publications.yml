@@ -24,6 +24,7 @@ conference:
     place: Ioannina, Greece
     accepted_on: '2026-11-11'
     url: https://sofsem2027.conf.uoi.gr/index.php?id=accepted-papers
+    arxiv: https://doi.org/10.48550/arXiv.2609.33292
 
   - id: SOFSEM2027-orientable-domination
     author:
@@ -40,6 +41,7 @@ conference:
     place: Ioannina, Greece
     accepted_on: '2026-11-11'
     url: https://sofsem2027.conf.uoi.gr/index.php?id=accepted-papers
+    arxiv: https://doi.org/10.48550/arXiv.2611.29202
 
   - id: MFCS2026-reconfiguration
     author:
