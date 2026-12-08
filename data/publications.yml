@@ -1,5 +1,16 @@
 # yaml-language-server: $schema=../schemas/publications.schema.json
 conference:
+  - id: ICALP2027-courcelle
+    author:
+      - Tatsuya Gima
+    title: Extending Courcelle's Theorem with Optimality Predicates
+    booktitle: The 54th International Colloquium on Automata, Languages, and Programming (ICALP 2027)
+    arxiv: http://arxiv.org/abs/2608.20175
+    year: '2027'
+    month: July
+    place: Kraków, Poland
+    accepted_on: '2026-12-08'
+
   - id: SOFSEM2027-forcing-minimum-cuts
     author:
       - Tatsuya Gima
@@ -500,12 +511,7 @@ journal:
     arxiv: https://arxiv.org/abs/2012.04910
 
 arxiv:
-  - id: arxiv-courcelle-optimality
-    year: '2026'
-    author:
-      - Tatsuya Gima
-    title: Extending Courcelle's Theorem with Optimality Predicates
-    arxiv: http://arxiv.org/abs/2608.20175
+
   - id: arxiv-toroidal-treewidth
     year: '2026'
     author:
